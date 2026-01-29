@@ -2,3 +2,4 @@ name: GroupTP
 version: '1.0-SNAPSHOT'
 main: fr.mynosci.groupTP.GroupTP
 api-version: '1.21'
+softdepend: [WorldGuard, WorldEdit]

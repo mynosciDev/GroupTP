@@ -1,0 +1,23 @@
+# GroupTP by mynosci
+
+# Configuration file for GroupTP plugin
+prefix: "§x§3§4§9§4§E§6&lG§x§4§B§8§F§D§F&lr§x§6§2§8§B§D§8&lo§x§7§9§8§6§D§1&lu§x§9§0§8§1§C§A&lp§x§ §8» "
+
+# WorldGuard hook enable/disable - #Default: true
+worldguard-hook: true
+worldguard-blacklisted-regions: ["__global__", "myblacklistedregion123456"]
+#__global__ is the default region, so if it is added as tp region, everyone will be teleported
+
+
+
+messages:
+  no-permission: "§cYou don't have the permission to do that."
+  console-error: "§cThis command can only be executed by a player."
+  tp-success: "§aYou have been teleported to the group spawn point of §e{group}§a."
+  tp-fail-no-group: "§cYou are not in a group."
+  tp-fail-no-spawn: "§cYour group does not have a spawn point set."
+  tp-fail-worldguard: "§cYou cannot teleport to your group spawn point because it is located in a WorldGuard region where teleportation is not allowed."
+  setspawn-success: "§aThe group spawn point for §e{group}§a has been set to your current location."
+  setspawn-fail-no-group: "§cYou are not in a group."
+  reload-success: "§aConfiguration reloaded successfully."
+  reload-fail-no-permission: "§cYou don't have permission to reload the configuration."

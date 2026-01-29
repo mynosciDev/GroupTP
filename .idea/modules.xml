@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/GroupTP.iml" filepath="$PROJECT_DIR$/GroupTP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/GroupTP.iml" filepath="$PROJECT_DIR$/.idea/GroupTP.iml" />
     </modules>
   </component>
 </project>
